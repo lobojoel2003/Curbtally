@@ -46,6 +46,7 @@ jobs:
     name: Node bundle
     needs: [verify, ci]
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
         with:
@@ -80,6 +81,7 @@ jobs:
     name: Docker image
     needs: [verify, ci]
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: read
       packages: write
