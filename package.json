@@ -51,7 +51,7 @@
 	},
 	"dependencies": {
 		"idb": "^8.0.3",
-		"maplibre-gl": "^5.24.2",
+		"maplibre-gl": "^6.22.0",
 		"pdfkit": "^0.21.0",
 		"postgres": "^3.4.7",
 		"zod": "^4.1.12"
