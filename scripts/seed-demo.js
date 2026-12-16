@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// @ts-nocheck: plain Node script, run without a build step.
 // Seeds the public demo study: real downtown street geometry (traced from
 // OpenStreetMap, © OpenStreetMap contributors, ODbL) with SIMULATED counts.
 // The counts come from a seeded random model, so every run produces the same

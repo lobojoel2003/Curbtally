@@ -263,9 +263,8 @@
 
 <div class="count-page">
 	<div class="topbar">
-		<label class="sweep-pick">
-			<span class="visually-hidden">Sweep</span>
-			<select bind:value={sweepId}>
+		<div class="sweep-pick">
+			<select bind:value={sweepId} aria-label="Sweep">
 				{#each sweeps as s (s.id)}
 					<option value={s.id}
 						>{formatDateShort(s.startsAt, tz)} · {formatTime(s.startsAt, tz)}{s.locked
@@ -274,7 +273,7 @@
 					>
 				{/each}
 			</select>
-		</label>
+		</div>
 		<span
 			class="sync"
 			class:offline={!online}
@@ -304,8 +303,7 @@
 			<div class="row filters">
 				{#if routes.length}
 					<label class="field-inline">
-						<span class="visually-hidden">Route</span>
-						<select bind:value={route}>
+						<select bind:value={route} aria-label="Route">
 							<option value="">All routes</option>
 							{#each routes as r (r)}<option value={r}>Route {r}</option>{/each}
 						</select>

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// @ts-nocheck: plain Node script, run without a build step.
 // Applies SQL files in db/migrations in name order, each once, inside a
 // transaction. Safe to run on every deploy: an advisory lock keeps two
 // instances from migrating at the same time.

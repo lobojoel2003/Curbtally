@@ -105,15 +105,12 @@
 		return s;
 	}
 
-	$effect(() => {
-		if (!draft) return;
-		if (!draft.labelEdited) {
-			const l = autoLabel(draft);
-			if (draft.label !== l) draft.label = l;
-		}
-		if (!draft.spacesEdited && !draft.id && measure && draft.spaces !== measure.estimate)
-			draft.spaces = measure.estimate;
-	});
+	// Auto values are derived and never written back, so what someone types
+	// always wins over the suggestion.
+	const shownLabel = $derived(draft ? (draft.labelEdited ? draft.label : autoLabel(draft)) : '');
+	const shownSpaces = $derived(
+		draft ? (draft.spacesEdited || !measure ? draft.spaces : measure.estimate) : 0
+	);
 
 	// Keep the map in step with the data and the selection.
 	$effect(() => {
@@ -299,13 +296,13 @@
 		if (!draft?.geom) return;
 		busy = true;
 		const body = {
-			label: draft.label.trim() || autoLabel(draft),
+			label: shownLabel.trim() || autoLabel(draft),
 			street: draft.street,
 			side: draft.side,
 			crossFrom: draft.crossFrom,
 			crossTo: draft.crossTo,
 			geom: draft.geom,
-			spaces: Number(draft.spaces),
+			spaces: Number(shownSpaces),
 			accessibleSpaces: Number(draft.accessibleSpaces),
 			timeLimitMinutes: draft.timeLimitMinutes,
 			pricing: draft.pricing,
@@ -581,8 +578,12 @@
 					<label class="field full">
 						<span>Label</span>
 						<input
-							bind:value={draft.label}
-							oninput={() => draft && (draft.labelEdited = true)}
+							value={shownLabel}
+							oninput={(e) => {
+								if (!draft) return;
+								draft.label = e.currentTarget.value;
+								draft.labelEdited = true;
+							}}
 							maxlength="160"
 							required
 						/>
@@ -593,14 +594,18 @@
 							type="number"
 							min="0"
 							max="5000"
-							bind:value={draft.spaces}
-							oninput={() => draft && (draft.spacesEdited = true)}
+							value={shownSpaces}
+							oninput={(e) => {
+								if (!draft) return;
+								draft.spaces = Number(e.currentTarget.value);
+								draft.spacesEdited = true;
+							}}
 							required
 						/>
 						{#if measure}
 							<span class="hint">
 								Estimate: {measure.estimate}
-								{#if draft.spaces !== measure.estimate}
+								{#if shownSpaces !== measure.estimate}
 									<button
 										type="button"
 										class="link"
@@ -615,7 +620,7 @@
 					</label>
 					<label class="field">
 						<span>Accessible</span>
-						<input type="number" min="0" max={draft.spaces} bind:value={draft.accessibleSpaces} />
+						<input type="number" min="0" max={shownSpaces} bind:value={draft.accessibleSpaces} />
 					</label>
 					<label class="field">
 						<span>Time limit</span>

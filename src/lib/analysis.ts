@@ -358,6 +358,13 @@ export function comparePeriods(
 export const pct = (v: number | null | undefined, digits = 0) =>
 	v == null || !Number.isFinite(v) ? '–' : `${(v * 100).toFixed(digits)}%`;
 
+/**
+ * Change in percentage points between two shares, computed from the rounded
+ * percentages people read, so "63% to 70%" always reads "+7 points".
+ */
+export const pointsBetween = (before: number, after: number) =>
+	(Math.round(after * 100) - Math.round(before * 100)) / 100;
+
 export const points = (delta: number) => {
 	const p = Math.round(delta * 100);
 	return `${p > 0 ? '+' : p < 0 ? '−' : '±'}${Math.abs(p)} point${Math.abs(p) === 1 ? '' : 's'}`;

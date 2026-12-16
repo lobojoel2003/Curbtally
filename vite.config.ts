@@ -35,8 +35,19 @@ export default defineConfig({
 		coverage: {
 			provider: 'v8',
 			include: ['src/lib/**/*.ts'],
-			exclude: ['src/lib/**/*.test.ts', 'src/lib/server/db.ts', 'src/lib/**/*.d.ts'],
-			reporter: ['text', 'html', 'lcov']
+			// Browser-only modules (maps, fetch wrappers) are exercised by the Playwright suite.
+			exclude: [
+				'src/lib/**/*.test.ts',
+				'src/lib/**/*.d.ts',
+				'src/lib/types.ts',
+				'src/lib/server/db.ts',
+				'src/lib/map/**',
+				'src/lib/api.ts',
+				'src/lib/geocode.ts',
+				'src/lib/build-info.ts'
+			],
+			reporter: ['text-summary', 'html', 'lcov'],
+			thresholds: { lines: 85, functions: 85, branches: 80, statements: 85 }
 		},
 		projects: [
 			{

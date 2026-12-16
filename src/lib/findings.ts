@@ -9,6 +9,7 @@ import {
 	pct,
 	plural,
 	points,
+	pointsBetween,
 	rate,
 	type Analysis,
 	type GroupKey,
@@ -166,15 +167,16 @@ export function comparisonFindings(
 		out.push(`${after.period.name} has no counts yet to compare with ${before.period.name}.`);
 		return out;
 	}
-	const dir = cmp.peakDelta > 0.005 ? 'rose' : cmp.peakDelta < -0.005 ? 'fell' : 'held steady';
+	const peakPoints = pointsBetween(before.peak?.occupancy ?? 0, after.peak?.occupancy ?? 0);
+	const dir = peakPoints > 0 ? 'rose' : peakPoints < 0 ? 'fell' : 'held steady';
 	out.push(
 		`Peak occupancy ${dir} from ${pct(before.peak?.occupancy)} (${before.period.name}) to ${pct(
 			after.peak?.occupancy
-		)} (${after.period.name}), ${points(cmp.peakDelta)}.`
+		)} (${after.period.name}), ${points(peakPoints)}.`
 	);
 	if (cmp.averageDelta != null)
 		out.push(
-			`Average occupancy moved from ${pct(before.average)} to ${pct(after.average)} (${points(cmp.averageDelta)}).`
+			`Average occupancy moved from ${pct(before.average)} to ${pct(after.average)} (${points(pointsBetween(before.average ?? 0, after.average ?? 0))}).`
 		);
 	const fullBefore = cmp.facilities.filter((c) => (c.before ?? -1) >= target - 1e-9).length;
 	const fullAfter = cmp.facilities.filter((c) => (c.after ?? -1) >= target - 1e-9).length;

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// @ts-nocheck: plain Node script, run without a build step.
 // Captures the README screenshots from a running instance with the demo
 // study seeded. Reseeds the demo at the end so the data it changes is restored.
 //

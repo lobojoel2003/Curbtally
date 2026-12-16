@@ -35,6 +35,13 @@ export default ts.config(
 		}
 	},
 	{
+		// Plain Node scripts are not type-checked; they say so at the top.
+		files: ['scripts/**/*.js'],
+		rules: {
+			'@typescript-eslint/ban-ts-comment': ['error', { 'ts-nocheck': 'allow-with-description' }]
+		}
+	},
+	{
 		files: ['**/*.svelte', '**/*.svelte.ts', '**/*.svelte.js'],
 		languageOptions: {
 			parserOptions: {
