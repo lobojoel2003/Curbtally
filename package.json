@@ -76,7 +76,7 @@
 		"svelte-check": "^4.3.3",
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.46.2",
-		"vite": "^7.2.2",
+		"vite": "^8.4.2",
 		"vitest": "^3.2.4"
 	}
 }
