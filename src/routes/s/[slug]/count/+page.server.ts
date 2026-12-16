@@ -1,0 +1,6 @@
+import { requirePageRole } from '$lib/server/guard';
+import type { PageServerLoad } from './$types';
+
+export const load: PageServerLoad = async ({ parent, params }) => {
+	return { bundle: requirePageRole(await parent(), params.slug, 'volunteer') };
+};

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Curbtally">
+  <rect width="64" height="64" rx="15" fill="#10212b"/>
+  <g stroke="#f2b705" stroke-width="5.2" stroke-linecap="round">
+    <path d="M17 14v26M26.5 14v26M36 14v26M45.5 14v26"/>
+  </g>
+  <path d="M11.5 35.5 51.5 18.5" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M8 48.5h48" stroke="#9fb0bd" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#f2b705" stroke-width="5" stroke-linecap="butt">
+    <path d="M10 53.5h8M22 53.5h8M34 53.5h8M46 53.5h8"/>
+  </g>
+</svg>

@@ -1,0 +1,700 @@
+{
+ "area": [
+  [
+   -93.6171412,
+   42.0271249
+  ],
+  [
+   -93.6102211,
+   42.0271249
+  ],
+  [
+   -93.6102211,
+   42.0242557
+  ],
+  [
+   -93.6171412,
+   42.0242557
+  ],
+  [
+   -93.6171412,
+   42.0271249
+  ]
+ ],
+ "faces": [
+  {
+   "street": "Main St",
+   "side": "N",
+   "crossFrom": "Clark Ave",
+   "crossTo": "Burnett Ave",
+   "coords": [
+    [
+     -93.6167644,
+     42.0251563
+    ],
+    [
+     -93.6155131,
+     42.0251563
+    ]
+   ]
+  },
+  {
+   "street": "Main St",
+   "side": "S",
+   "crossFrom": "Clark Ave",
+   "crossTo": "Burnett Ave",
+   "coords": [
+    [
+     -93.6167644,
+     42.0250487
+    ],
+    [
+     -93.6155131,
+     42.0250487
+    ]
+   ]
+  },
+  {
+   "street": "Main St",
+   "side": "N",
+   "crossFrom": "Burnett Ave",
+   "crossTo": "Kellogg Ave",
+   "coords": [
+    [
+     -93.6152664,
+     42.0251563
+    ],
+    [
+     -93.613873,
+     42.0251563
+    ]
+   ]
+  },
+  {
+   "street": "Main St",
+   "side": "S",
+   "crossFrom": "Burnett Ave",
+   "crossTo": "Kellogg Ave",
+   "coords": [
+    [
+     -93.6152664,
+     42.0250487
+    ],
+    [
+     -93.613873,
+     42.0250487
+    ]
+   ]
+  },
+  {
+   "street": "Main St",
+   "side": "N",
+   "crossFrom": "Kellogg Ave",
+   "crossTo": "Douglas Ave",
+   "coords": [
+    [
+     -93.6136048,
+     42.0251563
+    ],
+    [
+     -93.6122248,
+     42.0251563
+    ]
+   ]
+  },
+  {
+   "street": "Main St",
+   "side": "S",
+   "crossFrom": "Kellogg Ave",
+   "crossTo": "Douglas Ave",
+   "coords": [
+    [
+     -93.6136048,
+     42.0250487
+    ],
+    [
+     -93.6122248,
+     42.0250487
+    ]
+   ]
+  },
+  {
+   "street": "Main St",
+   "side": "N",
+   "crossFrom": "Douglas Ave",
+   "crossTo": "Duff Ave",
+   "coords": [
+    [
+     -93.611978,
+     42.0251563
+    ],
+    [
+     -93.6105886,
+     42.0251563
+    ]
+   ]
+  },
+  {
+   "street": "Main St",
+   "side": "S",
+   "crossFrom": "Douglas Ave",
+   "crossTo": "Duff Ave",
+   "coords": [
+    [
+     -93.611978,
+     42.0250487
+    ],
+    [
+     -93.6105886,
+     42.0250487
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "N",
+   "crossFrom": "Clark Ave",
+   "crossTo": "Burnett Ave",
+   "coords": [
+    [
+     -93.6167644,
+     42.0259413
+    ],
+    [
+     -93.6155131,
+     42.0259413
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "S",
+   "crossFrom": "Clark Ave",
+   "crossTo": "Burnett Ave",
+   "coords": [
+    [
+     -93.6167644,
+     42.0258537
+    ],
+    [
+     -93.6155131,
+     42.0258537
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "N",
+   "crossFrom": "Burnett Ave",
+   "crossTo": "Kellogg Ave",
+   "coords": [
+    [
+     -93.6152664,
+     42.0259413
+    ],
+    [
+     -93.613873,
+     42.0259413
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "S",
+   "crossFrom": "Burnett Ave",
+   "crossTo": "Kellogg Ave",
+   "coords": [
+    [
+     -93.6152664,
+     42.0258537
+    ],
+    [
+     -93.613873,
+     42.0258537
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "N",
+   "crossFrom": "Kellogg Ave",
+   "crossTo": "Douglas Ave",
+   "coords": [
+    [
+     -93.6136048,
+     42.0259413
+    ],
+    [
+     -93.6122248,
+     42.0259413
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "S",
+   "crossFrom": "Kellogg Ave",
+   "crossTo": "Douglas Ave",
+   "coords": [
+    [
+     -93.6136048,
+     42.0258537
+    ],
+    [
+     -93.6122248,
+     42.0258537
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "N",
+   "crossFrom": "Douglas Ave",
+   "crossTo": "Duff Ave",
+   "coords": [
+    [
+     -93.611978,
+     42.0259413
+    ],
+    [
+     -93.6105886,
+     42.0259413
+    ]
+   ]
+  },
+  {
+   "street": "5th St",
+   "side": "S",
+   "crossFrom": "Douglas Ave",
+   "crossTo": "Duff Ave",
+   "coords": [
+    [
+     -93.611978,
+     42.0258537
+    ],
+    [
+     -93.6105886,
+     42.0258537
+    ]
+   ]
+  },
+  {
+   "street": "Burnett Ave",
+   "side": "W",
+   "crossFrom": "6th St",
+   "crossTo": "5th St",
+   "coords": [
+    [
+     -93.6154488,
+     42.02682
+    ],
+    [
+     -93.6154488,
+     42.0259892
+    ]
+   ]
+  },
+  {
+   "street": "Burnett Ave",
+   "side": "E",
+   "crossFrom": "6th St",
+   "crossTo": "5th St",
+   "coords": [
+    [
+     -93.6153308,
+     42.02682
+    ],
+    [
+     -93.6153308,
+     42.0259892
+    ]
+   ]
+  },
+  {
+   "street": "Burnett Ave",
+   "side": "W",
+   "crossFrom": "5th St",
+   "crossTo": "Main St",
+   "coords": [
+    [
+     -93.6154488,
+     42.0258059
+    ],
+    [
+     -93.6154488,
+     42.0252041
+    ]
+   ]
+  },
+  {
+   "street": "Burnett Ave",
+   "side": "E",
+   "crossFrom": "5th St",
+   "crossTo": "Main St",
+   "coords": [
+    [
+     -93.6153308,
+     42.0258059
+    ],
+    [
+     -93.6153308,
+     42.0252041
+    ]
+   ]
+  },
+  {
+   "street": "Kellogg Ave",
+   "side": "W",
+   "crossFrom": "6th St",
+   "crossTo": "5th St",
+   "coords": [
+    [
+     -93.6138086,
+     42.02682
+    ],
+    [
+     -93.6138086,
+     42.0259892
+    ]
+   ]
+  },
+  {
+   "street": "Kellogg Ave",
+   "side": "E",
+   "crossFrom": "6th St",
+   "crossTo": "5th St",
+   "coords": [
+    [
+     -93.6136691,
+     42.02682
+    ],
+    [
+     -93.6136691,
+     42.0259892
+    ]
+   ]
+  },
+  {
+   "street": "Kellogg Ave",
+   "side": "W",
+   "crossFrom": "5th St",
+   "crossTo": "Main St",
+   "coords": [
+    [
+     -93.6138086,
+     42.0258059
+    ],
+    [
+     -93.6138086,
+     42.0252041
+    ]
+   ]
+  },
+  {
+   "street": "Kellogg Ave",
+   "side": "E",
+   "crossFrom": "5th St",
+   "crossTo": "Main St",
+   "coords": [
+    [
+     -93.6136691,
+     42.0258059
+    ],
+    [
+     -93.6136691,
+     42.0252041
+    ]
+   ]
+  },
+  {
+   "street": "Douglas Ave",
+   "side": "W",
+   "crossFrom": "6th St",
+   "crossTo": "5th St",
+   "coords": [
+    [
+     -93.6121604,
+     42.02682
+    ],
+    [
+     -93.6121604,
+     42.0259892
+    ]
+   ]
+  },
+  {
+   "street": "Douglas Ave",
+   "side": "E",
+   "crossFrom": "6th St",
+   "crossTo": "5th St",
+   "coords": [
+    [
+     -93.6120424,
+     42.02682
+    ],
+    [
+     -93.6120424,
+     42.0259892
+    ]
+   ]
+  },
+  {
+   "street": "Douglas Ave",
+   "side": "W",
+   "crossFrom": "5th St",
+   "crossTo": "Main St",
+   "coords": [
+    [
+     -93.6121604,
+     42.0258059
+    ],
+    [
+     -93.6121604,
+     42.0252041
+    ]
+   ]
+  },
+  {
+   "street": "Douglas Ave",
+   "side": "E",
+   "crossFrom": "5th St",
+   "crossTo": "Main St",
+   "coords": [
+    [
+     -93.6120424,
+     42.0258059
+    ],
+    [
+     -93.6120424,
+     42.0252041
+    ]
+   ]
+  }
+ ],
+ "lots": [
+  {
+   "label": "Post office lot",
+   "owner": "Post office",
+   "access": "customer",
+   "street": "Kellogg Ave",
+   "coords": [
+    [
+     -93.6145502,
+     42.026308
+    ],
+    [
+     -93.6140299,
+     42.026308
+    ],
+    [
+     -93.6140299,
+     42.0259892
+    ],
+    [
+     -93.6145502,
+     42.0259892
+    ],
+    [
+     -93.6145502,
+     42.026308
+    ]
+   ]
+  },
+  {
+   "label": "Bank lot on Burnett Ave",
+   "owner": "Bank",
+   "access": "customer",
+   "street": "Burnett Ave",
+   "coords": [
+    [
+     -93.6159235,
+     42.0267463
+    ],
+    [
+     -93.6156392,
+     42.0267463
+    ],
+    [
+     -93.6156392,
+     42.0264156
+    ],
+    [
+     -93.6159235,
+     42.0264156
+    ],
+    [
+     -93.6159235,
+     42.0267463
+    ]
+   ]
+  },
+  {
+   "label": "Lot behind 5th St shops",
+   "owner": "Private business",
+   "access": "customer",
+   "street": "5th St",
+   "coords": [
+    [
+     -93.6149043,
+     42.0258457
+    ],
+    [
+     -93.6143249,
+     42.0258457
+    ],
+    [
+     -93.6143249,
+     42.0255668
+    ],
+    [
+     -93.6149043,
+     42.0255668
+    ],
+    [
+     -93.6149043,
+     42.0258457
+    ]
+   ]
+  },
+  {
+   "label": "Salon lot on 5th St",
+   "owner": "Private business",
+   "access": "private",
+   "street": "5th St",
+   "coords": [
+    [
+     -93.6158806,
+     42.0258377
+    ],
+    [
+     -93.6155319,
+     42.0258377
+    ],
+    [
+     -93.6155319,
+     42.0256863
+    ],
+    [
+     -93.6158806,
+     42.0256863
+    ],
+    [
+     -93.6158806,
+     42.0258377
+    ]
+   ]
+  },
+  {
+   "label": "City lot south of Main St (west)",
+   "owner": "City",
+   "access": "public",
+   "street": "Main St",
+   "coords": [
+    [
+     -93.6166853,
+     42.0246462
+    ],
+    [
+     -93.6154515,
+     42.0246462
+    ],
+    [
+     -93.6154515,
+     42.0242876
+    ],
+    [
+     -93.6166853,
+     42.0242876
+    ],
+    [
+     -93.6166853,
+     42.0246462
+    ]
+   ]
+  },
+  {
+   "label": "Church lot",
+   "owner": "Church",
+   "access": "private",
+   "street": "5th St",
+   "coords": [
+    [
+     -93.6136651,
+     42.0262562
+    ],
+    [
+     -93.6130106,
+     42.0262562
+    ],
+    [
+     -93.6130106,
+     42.0259692
+    ],
+    [
+     -93.6136651,
+     42.0259692
+    ],
+    [
+     -93.6136651,
+     42.0262562
+    ]
+   ]
+  },
+  {
+   "label": "Museum lot on 5th St",
+   "owner": "Historical society",
+   "access": "customer",
+   "street": "5th St",
+   "coords": [
+    [
+     -93.6118037,
+     42.0258457
+    ],
+    [
+     -93.6113477,
+     42.0258457
+    ],
+    [
+     -93.6113477,
+     42.0255907
+    ],
+    [
+     -93.6118037,
+     42.0255907
+    ],
+    [
+     -93.6118037,
+     42.0258457
+    ]
+   ]
+  },
+  {
+   "label": "City lot south of Main St (east)",
+   "owner": "City",
+   "access": "public",
+   "street": "Main St",
+   "coords": [
+    [
+     -93.6134934,
+     42.0247658
+    ],
+    [
+     -93.6118305,
+     42.0247658
+    ],
+    [
+     -93.6118305,
+     42.0246462
+    ],
+    [
+     -93.6134934,
+     42.0245546
+    ],
+    [
+     -93.6134934,
+     42.0247658
+    ]
+   ]
+  }
+ ]
+}

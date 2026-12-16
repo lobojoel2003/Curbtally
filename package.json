@@ -1,0 +1,82 @@
+{
+	"name": "curbtally",
+	"version": "1.0.0",
+	"description": "Volunteer parking counts that add up to a parking study.",
+	"license": "AGPL-3.0-or-later",
+	"private": true,
+	"type": "module",
+	"author": "Joel Stain Lobo",
+	"homepage": "https://github.com/lobojoel2003/Curbtally#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lobojoel2003/Curbtally.git"
+	},
+	"bugs": {
+		"url": "https://github.com/lobojoel2003/Curbtally/issues"
+	},
+	"keywords": [
+		"parking",
+		"parking-study",
+		"occupancy",
+		"urban-planning",
+		"main-street",
+		"civic-tech",
+		"volunteers",
+		"maplibre",
+		"postgis",
+		"sveltekit",
+		"pwa",
+		"offline-first"
+	],
+	"engines": {
+		"node": ">=22.12"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"start": "node build",
+		"migrate": "node scripts/migrate.js",
+		"seed:demo": "node scripts/seed-demo.js",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+		"lint": "prettier --check . && eslint .",
+		"format": "prettier --write .",
+		"test": "vitest run",
+		"test:unit": "vitest run --project unit",
+		"test:db": "vitest run --project db",
+		"test:coverage": "vitest run --coverage",
+		"test:e2e": "playwright test --trace off",
+		"screenshots": "node scripts/screenshots.js"
+	},
+	"dependencies": {
+		"idb": "^8.0.3",
+		"maplibre-gl": "^5.24.2",
+		"pdfkit": "^0.21.0",
+		"postgres": "^3.4.7",
+		"zod": "^4.1.12"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.39.1",
+		"@playwright/test": "1.63.0",
+		"@sveltejs/adapter-node": "^5.4.0",
+		"@sveltejs/kit": "^2.70.4",
+		"@sveltejs/vite-plugin-svelte": "^6.2.1",
+		"@types/node": "^22.19.0",
+		"@types/pdfkit": "^0.17.3",
+		"@vitest/coverage-v8": "^3.2.4",
+		"eslint": "^9.39.1",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-svelte": "^3.13.0",
+		"fake-indexeddb": "^6.2.4",
+		"globals": "^16.5.0",
+		"prettier": "^3.6.2",
+		"prettier-plugin-svelte": "^3.4.0",
+		"svelte": "^5.43.0",
+		"svelte-check": "^4.3.3",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.46.2",
+		"vite": "^7.2.2",
+		"vitest": "^3.2.4"
+	}
+}
