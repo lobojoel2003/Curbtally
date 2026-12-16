@@ -1,0 +1,36 @@
+# Local or small-town deployment: Curbtally plus Postgres with PostGIS.
+#   docker compose up -d   then open http://localhost:3000
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: curbtally
+      POSTGRES_USER: curbtally
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-curbtally}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U curbtally -d curbtally']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  app:
+    image: ${CURBTALLY_IMAGE:-ghcr.io/lobojoel2003/curbtally:latest}
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - '${PORT:-3000}:3000'
+    environment:
+      DATABASE_URL: postgres://curbtally:${POSTGRES_PASSWORD:-curbtally}@db:5432/curbtally
+      ORIGIN: ${ORIGIN:-http://localhost:3000}
+      SEED_DEMO: ${SEED_DEMO:-true}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_TILE_URL: ${PUBLIC_TILE_URL:-https://tile.openstreetmap.org/{z}/{x}/{y}.png}
+
+volumes:
+  db-data:

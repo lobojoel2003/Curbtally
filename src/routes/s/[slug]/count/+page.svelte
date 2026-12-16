@@ -12,7 +12,7 @@
 	} from '$lib/map/facilities';
 	import { makeClock, mergeSweep, type PendingCount } from '$lib/offline/merge';
 	import { flush, pendingCounts, queueCount } from '$lib/offline/outbox';
-	import { NOT_COUNTED, occupancyColor } from '$lib/scale';
+	import { occupancyColor } from '$lib/scale';
 	import { durationLabel, formatDate, formatDateShort, formatTime } from '$lib/time';
 	import type { Count, Facility, Sweep } from '$lib/types';
 
@@ -146,9 +146,10 @@
 	const valueOf = (f: Facility) => cells.get(f.id)?.occupied ?? null;
 	const bump = (f: Facility, d: number) => record(f, Math.max(0, (valueOf(f) ?? 0) + d));
 
-	// Map view.
-	const bounds = untrack(() =>
-		bboxOf([data.bundle.study.area, ...data.bundle.facilities.map((f) => f.geom)])
+	// Map view: frame the faces to count rather than the whole study area.
+	const TO_COUNT = '#f2b705';
+	const bounds = untrack(
+		() => bboxOf(data.bundle.facilities.map((f) => f.geom)) ?? bboxOf([data.bundle.study.area])
 	);
 	$effect(() => {
 		if (!map) return;
@@ -156,7 +157,8 @@
 		setFacilities(map, facilities, (f) => {
 			const v = c.get(f.id)?.occupied;
 			return {
-				color: v == null ? NOT_COUNTED.color : occupancyColor(f.spaces > 0 ? v / f.spaces : null),
+				// Still to count: curb-paint yellow, so the to-do list stands out on the map.
+				color: v == null ? TO_COUNT : occupancyColor(f.spaces > 0 ? v / f.spaces : null),
 				counted: v != null,
 				selected: f.id === focusId
 			};
@@ -365,7 +367,7 @@
 					{@render controls(focused)}
 				</div>
 			{:else}
-				<p class="map-hint">Tap a block face or lot to count it.</p>
+				<p class="map-hint">Yellow dashes still need counting. Tap one to count it.</p>
 			{/if}
 		</div>
 

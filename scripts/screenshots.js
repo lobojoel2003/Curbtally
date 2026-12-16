@@ -108,7 +108,13 @@ async function main() {
 		await settle(mobile, 300);
 		await shot(mobile, 'count-phone');
 		await mobile.getByRole('button', { name: 'Map', exact: true }).click();
-		await settle(mobile, 2500);
+		await settle(mobile, 2000);
+		const box = await mobile.locator('.map-wrap .maplibregl-canvas').boundingBox();
+		if (box) {
+			// Zoom in on Main Street.
+			await mobile.mouse.dblclick(box.x + box.width * 0.5, box.y + box.height * 0.58);
+			await settle(mobile, 1500);
+		}
 		await shot(mobile, 'count-phone-map');
 		await phone.close();
 	} finally {
